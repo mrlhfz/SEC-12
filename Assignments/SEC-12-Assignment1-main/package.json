@@ -1,0 +1,15 @@
+{
+  "name": "sec-12-assignment1-main",
+  "version": "1.0.0",
+  "description": "Assignment 1 for SEC",
+  "license": "ISC",
+  "author": "Amirul Hafiz",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
