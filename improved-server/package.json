@@ -1,0 +1,21 @@
+{
+  "name": "improved-server",
+  "version": "1.0.0",
+  "description": "Improved server",
+  "license": "ISC",
+  "author": "Amirul Hafiz",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.3.1",
+    "express-validator": "7.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
